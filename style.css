@@ -123,13 +123,14 @@ font-size: 15px;
 }
 
 .container {
-   display: flex;
-   justify-content: center;
-   padding: 40px 16px;
+   padding: 40px 30px;
    margin: 0 auto;
    background-color: #f7ede2;
+   gap: 30px;
+   display: grid;
+   grid-template-columns: repeat(2, minmax(0, 1fr));
+   align-items: start;
    min-height: 70vh;
-   max-height: 100vh;
 }
 
 .table-title {
@@ -147,17 +148,16 @@ font-size: 15px;
 
 .tabulka-obal-muzi{
     width: 100%;
-    max-width: 700px;
-    height: 100%;
-    max-height: 350px;
+    max-width: 620px; 
     background-color: white;
     border-radius: 22px;
     padding: 20px 24px;
     border : 1px solid #ddd;
+    margin: 0 auto;
 }
 
 .tabulka-muzi{
-font-size: 13px;
+font-size: 12px;
 font-family: Inter, sans-serif;
 }
 
@@ -186,18 +186,16 @@ font-family: Inter, sans-serif;
 
 .tabulka-obal-dorastenci{
     width: 100%;
-    max-width: 700px;
-    height: 100%;
-    max-height: 700px;
+    max-width: 620px;
     background-color: white;
     border-radius: 22px;
     padding: 20px 24px;
-    margin-left: 20px;
     border : 1px solid #ddd;
+    margin: 0 auto;
 }
 
 .tabulka-dorastenci{
-    font-size: 13px;
+    font-size: 12px;
     font-family: Inter, sans-serif;
 }
 
@@ -212,6 +210,68 @@ font-family: Inter, sans-serif;
   padding-left: 9px;
   border-radius: 4px;
 }
+
+/* TABULKA STARSI ZIACI */
+
+.tabulka-obal-starsi-ziaci{
+    width: 100%;
+    max-width: 620px;
+    background-color: white;
+    border-radius: 22px;
+    padding: 20px 24px;
+    margin: 0 auto;
+    border : 1px solid #ddd;
+}
+
+.tabulka-starsi-ziaci{
+    font-size: 12px;
+    font-family: Inter, sans-serif;
+}
+
+.tabulka-starsi-ziaci td{
+    padding: 12px 16px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.tabulka-starsi-ziaci td.nas-tim {
+  border-left: 3px solid #bf4518;
+  padding-left: 9px;
+  border-radius: 4px;
+}
+
+/* TABULKA MLADSI ZIACI */
+
+.tabulka-obal-mladsi-ziaci{
+    width: 100%;
+    max-width: 620px;
+    background-color: white;
+    border-radius: 22px;
+    padding: 20px 24px;
+    margin: 0 auto; 
+    border : 1px solid #ddd;
+    
+}
+
+.tabulka-mladsi-ziaci{
+    font-size: 12px;
+    font-family: Inter, sans-serif;
+}
+
+.tabulka-mladsi-ziaci td{
+    padding: 12px 16px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.tabulka-mladsi-ziaci td.nas-tim {
+  border-left: 3px solid #bf4518;
+  padding-left: 9px;
+  border-radius: 4px;
+}
+
+
+
 
 
 
