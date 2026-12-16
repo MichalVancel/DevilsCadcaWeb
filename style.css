@@ -278,7 +278,11 @@ font-family: Inter, sans-serif;
 }
 
 
-
+.footer{
+background-color: #ffffff;
+min-height: 50vh;
+display: flex;
+}
 
 
 
