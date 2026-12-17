@@ -279,7 +279,7 @@ h1 {
 }
 
 
-.socialne-siete-obal{
+.socialne-siete-obal {
     background: linear-gradient(90deg, #d84b08 0%, #a81c14 100%);
     border-radius: 20px;
     padding: 50px 60px;
@@ -287,56 +287,56 @@ h1 {
     margin: 40px auto;
     display: flex;
     align-items: center;
-    
+
 }
 
-.text-vlavo{
-display: flex;
-flex-direction: column;
-gap:6px;
+.text-vlavo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
 }
 
-.socialne-siete-text{
-font-size: 15px;
-font-weight: 600;
-color: black;
-font-family: Segoe UI Variable, sans-serif;
-margin: 0;
+.socialne-siete-text {
+    font-size: 15px;
+    font-weight: 600;
+    color: black;
+    font-family: Segoe UI Variable, sans-serif;
+    margin: 0;
 }
 
-.socialne-siete-title{
-color: #ffffff;
-font-size: 40px;
-font-weight: 1000;
-font-family: Segoe UI Variable, sans-serif;
-margin: 0 0 10px 0;
+.socialne-siete-title {
+    color: #ffffff;
+    font-size: 40px;
+    font-weight: 1000;
+    font-family: Segoe UI Variable, sans-serif;
+    margin: 0 0 10px 0;
 }
 
-.socialne-siete-description{
-color: #ffffff;
-font-size: 20px;
-font-family: Segoe UI Variable, sans-serif;
-margin: 0 0 20px 0;
+.socialne-siete-description {
+    color: #ffffff;
+    font-size: 20px;
+    font-family: Segoe UI Variable, sans-serif;
+    margin: 0 0 20px 0;
 }
 
 
-.socialne-siete-btn{
-display: flex;
-gap: 15px;
-margin-left: auto;
-flex-direction: column;
+.socialne-siete-btn {
+    display: flex;
+    gap: 15px;
+    margin-left: auto;
+    flex-direction: column;
 }
 
-.btn-siete{
-color: #ffffff;
-text-decoration: none;
-border: 2px solid #ffffff;
-padding: 12px 24px;
-border-radius: 50px;
-font-weight: 800;
-font-size: 16px;
-text-align: center;
-min-width: 160px;
+.btn-siete {
+    color: #ffffff;
+    text-decoration: none;
+    border: 2px solid #ffffff;
+    padding: 12px 24px;
+    border-radius: 50px;
+    font-weight: 800;
+    font-size: 16px;
+    text-align: center;
+    min-width: 160px;
 }
 
 
@@ -371,7 +371,77 @@ min-width: 160px;
 }
 
 .footer {
-    background-color: #ffffff;
-    min-height: 50vh;
+    background: linear-gradient(90deg, #d84b08 0%, #a81c14 100%);
+    min-height: 20vh;
+    padding: 30px 40px;
     display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 100px;
+    color: #ffffff;
+}
+
+.footer-text {
+   display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 20px;
+    margin: 0;
+    font-family: Segoe UI Variable, sans-serif;
+    font-weight: bold;
+    
+
+}
+
+.footer-text p {
+    
+    margin: 0;
+}
+
+.footer-text img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+.footer-pravo {
+    display: flex;
+    gap: 80px;
+}
+
+.footer-contact .footer-social {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    font-family: Segoe UI Variable, sans-serif;
+}
+
+.footer-social h2 {
+    color: #ffffff;
+    filter: brightness(85%);
+    font-size: 20px;
+    font-weight: bold;
+    font-family: Segoe UI Variable, sans-serif;
+
+}
+
+.footer-contact h2 {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+    font-family: Segoe UI Variable, sans-serif;
+    filter: brightness(85%);
+}
+
+.footer-contact p {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 800;
+    font-family: Segoe UI Variable, sans-serif;
+
+}
+
+.footer-social a {
+    filter: brightness(90%);
 }
